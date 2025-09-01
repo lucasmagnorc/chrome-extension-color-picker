@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Color Picker</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <h2>Color Picker</h2>
+    <div class="row">
+      <button id="btnStart" class="btn-style505">Start Picker</button>
+      <button id="btnStop" class="stop">Stop Picker</button>
+    </div>
+
+    <div class="row">
+      <div id="swatch" class="swatch"></div>
+      <div class="copyArea">
+        <div class="copyRow">
+          <div class="muted" id="rgb">RGB(0, 0, 0)</div>
+          <button id="btnCopy" class="copy">Copiar</button>
+        </div>
+        <div class="copyRow">
+          <div class="muted" id="copyVal">#000000</div>
+          <button id="btnCopy" class="copy">Copiar</button>
+        </div>
+      </div>
+    </div>
+
+    <p class="muted">
+      Hover over the page to see the magnifying glass. Click to copy the HEX.
+      Esc to exit.
+    </p>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
